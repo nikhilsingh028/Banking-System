@@ -40,22 +40,21 @@ It uses a relational database structure with properly defined primary keys, fore
 ## 📁 Project Structure
 
 ```text
+
 Banking-System/
 │
-├── README.md
+├── 01_Database/
+├── 02_Tables/
+├── 03_Basic_Queries/
+├── 04_Joins/
+├── 05_Subqueries/
+├── 06_Views_Indexes/
+├── 07_Transactions/
+├── 08_Functions_Triggers/
+├── ER_Diagram/
 │
-├── SQL/
-│   ├── 01_Tables.sql
-│   ├── 02_Data.sql
-│   ├── 03_Basic_Queries.sql
-│   ├── 04_Joins.sql
-│   ├── 05_Subqueries.sql
-│   ├── 07_Views_Indexes.sql
-│   ├── 08_Transactions.sql
-│   └── 09_Functions_Triggers.sql
-│
-└── ER_Diagram/
-    └── banking_er_diagram.png
+└── README.md
+
 ```
 
 ---
