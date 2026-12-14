@@ -216,15 +216,6 @@ Through this project, I gained practical experience in:
 
 ---
 
-## 🔮 Future Enhancements
-
-- Add a Python or Django backend.
-- Develop a user-friendly banking interface.
-- Implement customer authentication and authorization.
-- Add transaction history and account statements.
-- Integrate the database with a REST API.
-
----
 
 ## 👨‍💻 Author
 
